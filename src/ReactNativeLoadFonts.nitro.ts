@@ -4,5 +4,6 @@ export interface ReactNativeLoadFonts extends HybridObject<{
   ios: 'swift';
   android: 'kotlin';
 }> {
-  multiply(a: number, b: number): number;
+  loadFont(name: string, data: string, type: string): Promise<string>;
+  loadFontFromFile(name: string, filePath: string): Promise<string>;
 }

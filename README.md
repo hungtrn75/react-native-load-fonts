@@ -1,4 +1,5 @@
-# @hungtrn75/react-native-load-fonts
+# @hungtrn75/react-native-load-fonts [New Arch Only]
+Fork from @vitrion/react-native-load-fonts
 
 A powerful and flexible library that allows you to load fonts dynamically at runtime via base64 encoded TTF or OTF on your React Native application.
 
@@ -70,8 +71,6 @@ loadFontFromFile("Roboto",  fontFilePath)
 ```
 
 More examples can be found in the [example](https://github.com/vitrionbv/react-native-load-fonts/tree/main/example) directory of the repository.
-
-![iOS Screenshot](screenshots/code.png)
 
 ## Functions
 

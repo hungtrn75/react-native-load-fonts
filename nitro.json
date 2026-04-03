@@ -1,0 +1,23 @@
+{
+  "cxxNamespace": ["hungtrn75_reactnativeloadfonts"],
+  "ios": {
+    "iosModuleName": "ReactNativeLoadFonts"
+  },
+  "android": {
+    "androidNamespace": ["hungtrn75","reactnativeloadfonts"],
+    "androidCxxLibName": "hungtrn75_reactnativeloadfonts"
+  },
+  "autolinking": {
+    "ReactNativeLoadFonts": {
+      "ios": {
+        "language": "swift",
+        "implementationClassName": "ReactNativeLoadFonts"
+      },
+      "android": {
+        "language": "kotlin",
+        "implementationClassName": "ReactNativeLoadFonts"
+      }
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}

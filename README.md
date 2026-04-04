@@ -6,12 +6,12 @@ A powerful and flexible library that allows you to load fonts dynamically at run
 [![npm version](https://img.shields.io/npm/v/\@hungtrn75/react-native-load-fonts.svg)](https://www.npmjs.com/package/\@hungtrn75/react-native-load-fonts)
 [![MIT License](https://img.shields.io/npm/l/\@hungtrn75/react-native-load-fonts.svg?style=flat)](https://npmjs.org/package/\@hungtrn75/react-native-load-fonts)
 [![Downloads](https://img.shields.io/npm/dt/@hungtrn75/react-native-load-fonts.svg?style=flat-square)](https://www.npmjs.com/package/@hungtrn75/react-native-load-fonts)
-[![Issues](https://img.shields.io/github/issues/vitrionbv/react-native-load-fonts.svg?style=flat-square)](https://github.com/vitrionbv/react-native-load-fonts/issues)
-[![Pull Requests](https://img.shields.io/github/issues-pr/vitrionbv/react-native-load-fonts.svg?style=flat-square)](https://github.com/vitrionbv/react-native-load-fonts/pulls)
-[![Last Commit](https://img.shields.io/github/last-commit/vitrionbv/react-native-load-fonts.svg?style=flat-square)](https://github.com/vitrionbv/react-native-load-fonts/pulls)
-[![Code Size](https://img.shields.io/github/languages/code-size/vitrionbv/react-native-load-fonts.svg?style=flat-square)](https://github.com/vitrionbv/react-native-load-fonts)
+[![Issues](https://img.shields.io/github/issues/hungtrn75/react-native-load-fonts.svg?style=flat-square)](https://github.com/hungtrn75/react-native-load-fonts/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/hungtrn75/react-native-load-fonts.svg?style=flat-square)](https://github.com/hungtrn75/react-native-load-fonts/pulls)
+[![Last Commit](https://img.shields.io/github/last-commit/hungtrn75/react-native-load-fonts.svg?style=flat-square)](https://github.com/hungtrn75/react-native-load-fonts/pulls)
+[![Code Size](https://img.shields.io/github/languages/code-size/hungtrn75/react-native-load-fonts.svg?style=flat-square)](https://github.com/hungtrn75/react-native-load-fonts)
 [![TypeScript Version](https://img.shields.io/npm/types/typescript.svg?style=flat-square)](https://www.npmjs.com/package/typescript)
-[![Forks](https://img.shields.io/github/forks/vitrionbv/react-native-load-fonts.svg?style=flat-square)](https://github.com/vitrionbv/react-native-load-fonts/network/members)
+[![Forks](https://img.shields.io/github/forks/hungtrn75/react-native-load-fonts.svg?style=flat-square)](https://github.com/hungtrn75/react-native-load-fonts/network/members)
 
 ## Screenshots
 
@@ -70,7 +70,7 @@ loadFontFromFile("Roboto",  fontFilePath)
 
 ```
 
-More examples can be found in the [example](https://github.com/vitrionbv/react-native-load-fonts/tree/main/example) directory of the repository.
+More examples can be found in the [example](https://github.com/hungtrn75/react-native-load-fonts/tree/main/example) directory of the repository.
 
 ## Functions
 
@@ -92,11 +92,11 @@ The actual name the font was registered with. Use this name for your `fontFamily
 
 - **Note for iOS:** On iOS, it is not possible to explicitly specify the font name when loading fonts dynamically. As a result, both Android and iOS platforms will return the actual registered font name. For Android, this will be whatever you pass in, but for iOS, it will be the name embedded within the font file. To avoid any potential issues, it is recommended to always use the full font name embedded in the font file.
 
-- **Ensuring Proper Display:** It's important to note that the dynamically loaded font will only be displayed correctly if you provide the appropriate `fontWeight` and `fontStyle` values when applying the font. Be sure to refer to the provided [example](https://github.com/vitrionbv/react-native-load-fonts/tree/main/example) for guidance on using the correct font weight and font style configurations.
+- **Ensuring Proper Display:** It's important to note that the dynamically loaded font will only be displayed correctly if you provide the appropriate `fontWeight` and `fontStyle` values when applying the font. Be sure to refer to the provided [example](https://github.com/hungtrn75/react-native-load-fonts/tree/main/example) for guidance on using the correct font weight and font style configurations.
 
 ## Contributing
 
-See the [contributing guide](https://github.com/vitrionbv/react-native-load-fonts/blob/main/CONTRIBUTING.md) to learn how to contribute to the repository and the development workflow.
+See the [contributing guide](https://github.com/hungtrn75/react-native-load-fonts/blob/main/CONTRIBUTING.md) to learn how to contribute to the repository and the development workflow.
 
 ## License
 

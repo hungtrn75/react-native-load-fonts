@@ -1,4 +1,4 @@
-# @hungtrn75/react-native-load-fonts [New Arch Only]
+# @hungtrn75/react-native-load-fonts [New Arch Only with Nitro Module]
 Fork from @vitrion/react-native-load-fonts
 
 A powerful and flexible library that allows you to load fonts dynamically at runtime via base64 encoded TTF or OTF on your React Native application.

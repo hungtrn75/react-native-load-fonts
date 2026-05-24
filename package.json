@@ -1,6 +1,7 @@
 {
   "name": "@hungtrn75/react-native-load-fonts",
-  "version": "0.1.1",
+  "packageName": "react-native-load-fonts",
+  "version": "0.1.2",
   "description": "New arch for @vitrion/react-native-load-fonts with nitro module",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
@@ -36,10 +37,12 @@
   "scripts": {
     "example": "yarn workspace @hungtrn75/react-native-load-fonts-example",
     "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
-    "prepare": "bob build",
+    "prepare": "bob build && node scripts/inject-package-info.js",
     "nitrogen": "nitrogen",
     "typecheck": "tsc",
-    "lint": "eslint \"**/*.{js,ts,tsx}\""
+    "lint": "eslint \"**/*.{js,ts,tsx}\"",
+    "cleanup-tgz": "node scripts/cleanup-tgz.js",
+    "build:tgz": "yarn cleanup-tgz && yarn clean && yarn prepare && yarn pack --filename \"$(node -p \"require('./package.json').packageName\")-$(node -p \"require('./package.json').version\").tgz\""
   },
   "keywords": [
     "react-native",
